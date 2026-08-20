@@ -16,7 +16,7 @@ export const About = () => {
 
             <div className="rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
                 <p className="text-gray-300 mb-6">
-                    Estudiante avanzado de Licenciatura en Ciencias de la Computación y no se que más poner
+                    Soy un estudiante avanzado de Licenciatura en Ciencias de la Computación y Analista Programador Universitario, con experiencia tanto en la utilización de distintas tecnologías como el desarrollo de habilidades blandas como el trabajo en equipo, coordinación y liderazgo mediante la participación en diferentes grupos de desarrollo. Busco sumar experiencia en proyectos de mayor magnitud para así ampliar mi aprendizaje y formación como profesional.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -54,12 +54,18 @@ export const About = () => {
                     <ul className="list-disc list-inside text-gray-300 space-y-2">
                         <li>
                             <strong>
+                                Analista Programador Universitario
+                            </strong> - 
+                                Universidad Nacional del Comahue (Recibido en 2025)
+                        </li>
+                        <li>
+                            <strong>
                                 Ciencias de la Computación 
                             </strong> - 
                                 Universidad Nacional del Comahue (2022 - Actualidad)
                         </li>
                         <li>
-                            Cursos: Backend
+                            Cursos de Programación Backend (Coderhouse)
                         </li>
                     </ul>
                 </div>
@@ -67,8 +73,8 @@ export const About = () => {
                     <h3 className="text-xl font-bold mb-4">Work Experience</h3>
                     <div className="space-y-4 text-gray-300">
                         <div>
-                            <h4 className="font-semibold"> Denme laburo porfa </h4>
-                            <p> Acá iría una descripción del laburo pero no tengo laburo jeje</p>
+                            <h4 className="font-semibold"> IT en Caflibra </h4>
+                            <p> Desarrollo y mantenimiento del sistema utilizado para el monitoreo y gestión de recursos relacionados a las redes de fibra óptica instaladas por la empresa. </p>
                         </div>
                     </div>
                 </div>
